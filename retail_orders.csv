@@ -1,0 +1,25 @@
+order_id,date,customer,city,product,price,qty
+101,2026-12-01,Asha,Jalandhar,Notebook,60,5
+102,2026-12-01,Ravi, jalandhar,Bag,"Rs 1,200",1
+103,02 Dec 2026,Meena,Ludhiana,bottle,350,2
+104,2026-12-02,Karan,JALANDHAR,Lamp,900,1
+105,2026-12-02,Simran,Amritsar,Pen,10,20
+103,2026-12-02,Meena,Ludhiana,Bottle,350,2
+106,03 Dec 2026,Arjun,ludhiana ,Bag,,2
+107,2026-12-03,Neha,Phagwara,Notebook,60,
+108,2026-12-03,Vikram,Jalandhar,LAMP,Rs 900,2
+109,2026-12-04,Pooja,Amritsar,Bottle,350,3
+110,2026-12-04,Imran,Phagwara ,Bag,1200,1
+110,2026-12-04,Imran,Phagwara ,Bag,1200,1
+111,05 Dec 2026,Divya,amritsar,Notebook,60,10
+112,2026-12-05,Harpreet,Jalandhar,Pen,10,50
+113,2026-12-05,Rohit,Ludhiana,Lamp,,1
+114,2026-12-06,Sara,Phagwara,Bottle,Rs 350,1
+115,2026-12-06,Manish,LUDHIANA,Notebook,60,8
+116,06 Dec 2026,Gurleen, Jalandhar,Bag,"Rs 1,200",2
+117,2026-12-07,Anil,Amritsar,bag ,1200,1
+118,2026-12-07,Kavya,Phagwara,Pen,,30
+119,2026-12-07,Tarun,Jalandhar,Bottle,350,
+120,2026-12-08,Nisha,Ludhiana,Bag,1200,1
+120,08 Dec 2026,Nisha,ludhiana,Bag,"Rs 1,200",1
+104,2026-12-02,Karan,JALANDHAR,Lamp,900,1
